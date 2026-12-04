@@ -1,7 +1,4 @@
-# 你85没时间改 所以是res的
-# Ou's Friends
-
-你这是要，交换友链吗？(´·ω·`)
+# Aris's Friends
 
 ## 交换要求
 
@@ -28,14 +25,10 @@
   - 站点名称：233355607的生草小站 [非强制]
   - URL：`https://233355607.xyz`
   - Slogan：`一个音游人的摸鱼站` [非强制]
-  - Logo
-    - [我的头像](https://avatars.slirv.vip/alice)
-    - [站点图标](https://avatars.slirv.vip/alice)
-  - Banner
-    - 如果你的友链样式需要 Banner / 背景图，可以使用 [这个](没拍)
+  - [头像 / Favicon](https://api.sirvr.win/pr/avatars/233355607)
 - 准备好你的网站信息
   - 你需要提供 `站长名称`、`Slogan` 和 `网站链接`
-  - 同时，你需要自备一个 256x 的 WebP 格式头像；
+  - 同时，你需要自备一个头像链接；
   - 请确保你提供的信息是适合全年龄段的人群的内容。
   - 下述是一个对你有用的示例：
 
@@ -59,3 +52,7 @@
 - 在整理友链时不小心丢失数据。
 
 你完全可以在出现这种状况时向我提出重新添加友链的要求，但请在发起 Pull Request 时带上 `#LOST` 的 Tag。
+
+---
+
+_Written by [Restent Ou](https://github.com/gxres042)_

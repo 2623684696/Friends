@@ -1,10 +1,11 @@
 {
+	"type": "module",
+	"private": true,
 	"devDependencies": {
-		"@cloudflare/kv-asset-handler": "^0.3.1",
-		"@types/node": "^20.11.6"
+		"@types/node": "^26.6.11"
 	},
 	"dependencies": {
-		"fs-extra": "^11.2.0",
-		"js-yaml": "^4.1.0"
+		"fs-extra": "^11.4.1",
+		"js-yaml": "^5.5.0"
 	}
 }

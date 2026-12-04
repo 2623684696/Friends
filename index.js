@@ -1,4 +1,4 @@
-const {
+import {
   fs,
   writeFileSync,
   mkdirSync,
@@ -6,8 +6,8 @@ const {
   copySync,
   existsSync,
   rmSync
-} = require("fs-extra");
-const yaml = require("js-yaml");
+} from "fs-extra";
+import yaml from 'js-yaml'
 
 try {
  if (existsSync("./dist/")) {
